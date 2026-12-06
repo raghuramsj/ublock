@@ -32,6 +32,7 @@ autotrader.com##div.container:has(div[data-qaid="cntr-crawl-path-footer"])
 
 sfchronicle.com##div.ad-module--ad--16cf1
 sfchronicle.com##[data-layout="Layout1Column"]:has([data-block-type="ad"])
+sfchronicle.com#div.package:has(div>div#Flex1)
 
 politico.com##div.border-b:has(div[aria-label='Advertisement'])
 
@@ -39,4 +40,4 @@ ebay.com##div.vod-ads-placement
 
 wallhop.io##body>div.bar
 wallhop.io##body>p.foot
-wallhop.io##body>article:style(margin: 32px auto !important)
+wallhop.io##body>article:style(margin: 0 auto !important)
