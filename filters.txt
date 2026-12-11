@@ -41,3 +41,4 @@ ebay.com##div.vod-ads-placement
 wallhop.io##body>div.bar
 wallhop.io##body>p.foot
 wallhop.io##body>article:style(margin: 0 auto !important)
+unwall.app##div:has(>div[data-testid="reader-toolbar"])
