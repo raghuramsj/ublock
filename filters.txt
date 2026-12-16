@@ -18,6 +18,7 @@ finance.yahoo.com##div#alphaspace-fab
 finance.yahoo.com##div.tradeNow
 finance.yahoo.com##section.video-above-dock
 finance.yahoo.com##li.dock-item[data-id="portfolio"]
+finance.yahoo.com##div:has(> a[data-testid="fes-bottom-banner"]
 
 autotrader.com##div#fixedAdContainer
 autotrader.com##div[data-grid-card="spotlight"]
